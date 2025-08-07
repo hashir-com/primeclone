@@ -4,7 +4,6 @@ import 'package:primeclone/screens/movie_detail_screen.dart';
 import 'package:primeclone/services/api_service.dart';
 import 'package:primeclone/widgets/bottomnavigation.dart';
 
-
 class Searchscreen extends StatefulWidget {
   const Searchscreen({super.key});
 
@@ -61,7 +60,6 @@ class _SearchscreenState extends State<Searchscreen> {
         backgroundColor: Colors.black,
         body: Column(
           children: [
-   
             Padding(
               padding: const EdgeInsets.all(8.0),
               child: TextField(
