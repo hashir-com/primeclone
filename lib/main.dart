@@ -11,7 +11,7 @@ class PrimeVideoApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Prime Video Clone',
+      title: 'PrimeVideo Clone',
       theme: ThemeData.dark(),
       debugShowCheckedModeBanner: false,
       home: const Splash(),
